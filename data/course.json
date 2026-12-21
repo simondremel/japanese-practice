@@ -1,0 +1,834 @@
+{
+ "generatedAt": "2026-12-21",
+ "units": [
+  {
+   "section": 1,
+   "unit": 1,
+   "title": "Order food and drinks",
+   "unlocked": true,
+   "words": [
+    {
+     "jp": "です",
+     "en": [
+      "is",
+      "it's",
+      "you're",
+      "I'm"
+     ]
+    },
+    {
+     "jp": "ごはん",
+     "en": [
+      "rice"
+     ]
+    },
+    {
+     "jp": "と",
+     "en": [
+      "and"
+     ]
+    },
+    {
+     "jp": "ください",
+     "en": [
+      "please"
+     ]
+    },
+    {
+     "jp": "おちゃ",
+     "en": [
+      "green tea"
+     ]
+    },
+    {
+     "jp": "みず",
+     "en": [
+      "water"
+     ]
+    },
+    {
+     "jp": "すし",
+     "en": [
+      "sushi"
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "jp": "ごはんとみず、ください！",
+     "en": "Rice and water, please!",
+     "source": "phrase"
+    },
+    {
+     "jp": "おちゃです。",
+     "en": "It's green tea.",
+     "source": "phrase"
+    },
+    {
+     "jp": "すしとおちゃ、ください。",
+     "en": "Sushi and green tea, please.",
+     "source": "phrase"
+    },
+    {
+     "jp": "みずとすし、ください。",
+     "en": "Water and sushi, please.",
+     "source": "phrase"
+    },
+    {
+     "jp": "ごはんです。",
+     "en": "It's rice.",
+     "source": "phrase"
+    },
+    {
+     "jp": "すしです。",
+     "en": "It's sushi.",
+     "source": "tip"
+    },
+    {
+     "jp": "すしとみず",
+     "en": "sushi and water",
+     "source": "tip"
+    },
+    {
+     "jp": "おちゃとすし",
+     "en": "tea and sushi",
+     "source": "tip"
+    }
+   ],
+   "tips": [
+    {
+     "title": "The copula \"desu\"",
+     "body": [
+      {
+       "kind": "text",
+       "text": "です (desu) is a polite way to say \"it is\" or \"this is.\" It comes at the end of the sentence, right after the noun.",
+       "highlight": [
+        "です"
+       ]
+      },
+      {
+       "kind": "example",
+       "jp": "すしです。",
+       "en": "It's sushi.",
+       "highlight": [
+        "です"
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "Unlike English, Japanese often omits \"it\" or \"this\" when the context is clear.",
+       "highlight": []
+      }
+     ]
+    },
+    {
+     "title": "Linking nouns with \"to\"",
+     "body": [
+      {
+       "kind": "text",
+       "text": "To connect two nouns (like \"and\" in English), use と (to) between them.",
+       "highlight": [
+        "と"
+       ]
+      },
+      {
+       "kind": "table",
+       "rows": [
+        [
+         "Japanese",
+         "English"
+        ],
+        [
+         "すしとみず",
+         "sushi and water"
+        ],
+        [
+         "おちゃとすし",
+         "tea and sushi"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": 1,
+   "unit": 2,
+   "title": "Describe people",
+   "unlocked": true,
+   "words": [
+    {
+     "jp": "がくせい",
+     "en": [
+      "student"
+     ]
+    },
+    {
+     "jp": "ひと",
+     "en": [
+      "person"
+     ]
+    },
+    {
+     "jp": "べんごし",
+     "en": [
+      "lawyer"
+     ]
+    },
+    {
+     "jp": "せんせい",
+     "en": [
+      "teacher"
+     ]
+    },
+    {
+     "jp": "です",
+     "en": [
+      "is"
+     ]
+    },
+    {
+     "jp": "かっこいい",
+     "en": [
+      "cool"
+     ]
+    },
+    {
+     "jp": "いしゃ",
+     "en": [
+      "doctor"
+     ]
+    },
+    {
+     "jp": "やさしい",
+     "en": [
+      "kind",
+      "easy",
+      "nice"
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "jp": "せんせいです。",
+     "en": "He's a teacher.",
+     "source": "phrase"
+    },
+    {
+     "jp": "やさしいひとです。",
+     "en": "She's a nice person.",
+     "source": "phrase"
+    },
+    {
+     "jp": "いしゃです。",
+     "en": "She's a doctor.",
+     "source": "phrase"
+    },
+    {
+     "jp": "がくせいです。",
+     "en": "She's a student.",
+     "source": "phrase"
+    },
+    {
+     "jp": "かっこいいせんせいです！",
+     "en": "He's a cool teacher!",
+     "source": "phrase"
+    },
+    {
+     "jp": "やさしいです。",
+     "en": "(He/She) is kind.",
+     "source": "tip"
+    },
+    {
+     "jp": "やさしいいしゃ",
+     "en": "a kind doctor",
+     "source": "tip"
+    },
+    {
+     "jp": "あおいぼうし",
+     "en": "a blue hat",
+     "source": "tip"
+    },
+    {
+     "jp": "たかいピザ",
+     "en": "an expensive pizza",
+     "source": "tip"
+    }
+   ],
+   "tips": [
+    {
+     "title": "The polite copula \"desu\"",
+     "body": [
+      {
+       "kind": "text",
+       "text": "です (desu) is the polite copula, similar to \"is\" or \"am\" in English. It's used to identify or describe people and things.",
+       "highlight": [
+        "です"
+       ]
+      },
+      {
+       "kind": "example",
+       "jp": "いしゃです。",
+       "en": "(I am / He is / She is) a doctor.",
+       "highlight": [
+        "です"
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "Notice that the subject (I, he, she) is often omitted in Japanese when it's clear from context. This is very common when describing or identifying people.",
+       "highlight": []
+      }
+     ]
+    },
+    {
+     "title": "i-adjectives with \"desu\"",
+     "body": [
+      {
+       "kind": "text",
+       "text": "When using an i-adjective to describe something, です comes directly after the adjective.",
+       "highlight": [
+        "です"
+       ]
+      },
+      {
+       "kind": "example",
+       "jp": "やさしいです。",
+       "en": "(He/She) is kind.",
+       "highlight": [
+        "です"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "i-adjectives modifying nouns",
+     "body": [
+      {
+       "kind": "text",
+       "text": "When an i-adjective describes a noun, it goes directly before the noun—just like in English.",
+       "highlight": []
+      },
+      {
+       "kind": "table",
+       "rows": [
+        [
+         "Japanese",
+         "English"
+        ],
+        [
+         "やさしいいしゃ",
+         "a kind doctor"
+        ],
+        [
+         "あおいぼうし",
+         "a blue hat"
+        ],
+        [
+         "たかいピザ",
+         "an expensive pizza"
+        ]
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "This [adjective + noun] combination forms a noun phrase that can be used with です.",
+       "highlight": [
+        "です"
+       ]
+      },
+      {
+       "kind": "example",
+       "jp": "やさしいひとです。",
+       "en": "(He/She) is a kind person.",
+       "highlight": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": 1,
+   "unit": 3,
+   "title": "Greet and say goodbye",
+   "unlocked": true,
+   "words": [
+    {
+     "jp": "またあした",
+     "en": [
+      "see you tomorrow"
+     ]
+    },
+    {
+     "jp": "こんばんは",
+     "en": [
+      "good evening"
+     ]
+    },
+    {
+     "jp": "さん",
+     "en": [
+      "Mr.",
+      "Miss",
+      "Mrs.",
+      "3"
+     ]
+    },
+    {
+     "jp": "です",
+     "en": [
+      "is",
+      "it's",
+      "you're",
+      "I'm"
+     ]
+    },
+    {
+     "jp": "こんにちは",
+     "en": [
+      "good afternoon",
+      "hi",
+      "hello"
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "jp": "こんにちは、はなです。",
+     "en": "Hello, I'm Hana.",
+     "source": "phrase"
+    },
+    {
+     "jp": "こんばんは！",
+     "en": "Good evening!",
+     "source": "phrase"
+    },
+    {
+     "jp": "なおみさん、またあした。",
+     "en": "See you tomorrow, Naomi.",
+     "source": "phrase"
+    },
+    {
+     "jp": "けんです、こんにちは。",
+     "en": "I'm Ken, hello.",
+     "source": "phrase"
+    },
+    {
+     "jp": "はなさん、こんばんは。",
+     "en": "Good evening, Hana.",
+     "source": "phrase"
+    },
+    {
+     "jp": "けんです。",
+     "en": "(I) am Ken.",
+     "source": "tip"
+    }
+   ],
+   "tips": [
+    {
+     "title": "Introducing yourself with です",
+     "body": [
+      {
+       "kind": "text",
+       "text": "To introduce yourself, simply say your name followed by です (desu). There's no need to say \"I\" — it's understood from context.",
+       "highlight": [
+        "です"
+       ]
+      },
+      {
+       "kind": "example",
+       "jp": "けんです。",
+       "en": "(I) am Ken.",
+       "highlight": []
+      }
+     ]
+    },
+    {
+     "title": "The honorific さん",
+     "body": [
+      {
+       "kind": "text",
+       "text": "When addressing or referring to others, attach さん (san) to their name as a sign of respect. However, never use さん with your own name.",
+       "highlight": [
+        "さん"
+       ]
+      },
+      {
+       "kind": "table",
+       "rows": [
+        [
+         "Situation",
+         "Example"
+        ],
+        [
+         "Talking about yourself",
+         "けんです。"
+        ],
+        [
+         "Addressing someone else",
+         "けんさん、こんにちは。"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": 1,
+   "unit": 4,
+   "title": "Talk about food",
+   "unlocked": true,
+   "words": [
+    {
+     "jp": "ケーキ",
+     "en": [
+      "cake"
+     ]
+    },
+    {
+     "jp": "か",
+     "en": [
+      "or",
+      "is it?",
+      "that",
+      "if"
+     ]
+    },
+    {
+     "jp": "ピザ",
+     "en": [
+      "pizza"
+     ]
+    },
+    {
+     "jp": "はい",
+     "en": [
+      "yes"
+     ]
+    },
+    {
+     "jp": "おいしい",
+     "en": [
+      "good",
+      "delicious",
+      "tasty"
+     ]
+    },
+    {
+     "jp": "サラダ",
+     "en": [
+      "salad"
+     ]
+    },
+    {
+     "jp": "ラーメン",
+     "en": [
+      "ramen"
+     ]
+    },
+    {
+     "jp": "これ",
+     "en": [
+      "this",
+      "these",
+      "this (one)",
+      "that's"
+     ]
+    },
+    {
+     "jp": "は",
+     "en": [
+      "is",
+      "with",
+      "regarding",
+      "for"
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "jp": "これはごはんです。",
+     "en": "This is rice.",
+     "source": "phrase"
+    },
+    {
+     "jp": "ラーメンはおいしいですか。",
+     "en": "Is ramen tasty?",
+     "source": "phrase"
+    },
+    {
+     "jp": "ピザ、ください。",
+     "en": "Pizza, please.",
+     "source": "phrase"
+    },
+    {
+     "jp": "これはおちゃですか。",
+     "en": "Is this green tea?",
+     "source": "phrase"
+    },
+    {
+     "jp": "はい、これはおいしいです。",
+     "en": "Yes, this is tasty.",
+     "source": "phrase"
+    },
+    {
+     "jp": "これはすしです。",
+     "en": "This is sushi.",
+     "source": "tip"
+    },
+    {
+     "jp": "ピザはおいしいです。",
+     "en": "Pizza is delicious.",
+     "source": "tip"
+    },
+    {
+     "jp": "これはすしですか。",
+     "en": "Is this sushi?",
+     "source": "tip"
+    },
+    {
+     "jp": "おいしいですか。",
+     "en": "Is it delicious?",
+     "source": "tip"
+    }
+   ],
+   "tips": [
+    {
+     "title": "Basic sentence structure",
+     "body": [
+      {
+       "kind": "text",
+       "text": "Japanese sentences follow a different order than English. The particle は (wa) marks the topic, and です (desu) comes at the end.",
+       "highlight": [
+        "は",
+        "です"
+       ]
+      },
+      {
+       "kind": "table",
+       "rows": [
+        [
+         "English",
+         "Japanese"
+        ],
+        [
+         "This is sushi.",
+         "これはすしです。"
+        ],
+        [
+         "Pizza is delicious.",
+         "ピザはおいしいです。"
+        ]
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "Note: The particle is written as は (ha) but pronounced wa when used as a topic marker.",
+       "highlight": []
+      }
+     ]
+    },
+    {
+     "title": "Forming questions",
+     "body": [
+      {
+       "kind": "text",
+       "text": "To turn a statement into a yes/no question, simply add か (ka) at the end. No word order change is needed!",
+       "highlight": [
+        "か"
+       ]
+      },
+      {
+       "kind": "example",
+       "jp": "これはすしですか。",
+       "en": "Is this sushi?",
+       "highlight": [
+        "か"
+       ]
+      },
+      {
+       "kind": "example",
+       "jp": "おいしいですか。",
+       "en": "Is it delicious?",
+       "highlight": [
+        "か"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": 1,
+   "unit": 5,
+   "title": "Talk about countries and nationalities",
+   "unlocked": true,
+   "words": [
+    {
+     "jp": "ブラジルじん",
+     "en": [
+      "Brazilian"
+     ]
+    },
+    {
+     "jp": "ちいさい",
+     "en": [
+      "small"
+     ]
+    },
+    {
+     "jp": "ブラジル",
+     "en": [
+      "Brazil"
+     ]
+    },
+    {
+     "jp": "ベトナム",
+     "en": [
+      "Vietnam"
+     ]
+    },
+    {
+     "jp": "ベトナムじん",
+     "en": [
+      "Vietnamese"
+     ]
+    },
+    {
+     "jp": "アメリカじん",
+     "en": [
+      "American"
+     ]
+    },
+    {
+     "jp": "カナダ",
+     "en": [
+      "Canada"
+     ]
+    },
+    {
+     "jp": "カナダじん",
+     "en": [
+      "Canadian"
+     ]
+    },
+    {
+     "jp": "にほんじん",
+     "en": [
+      "Japanese person"
+     ]
+    },
+    {
+     "jp": "おおきい",
+     "en": [
+      "big"
+     ]
+    },
+    {
+     "jp": "にほん",
+     "en": [
+      "Japan"
+     ]
+    },
+    {
+     "jp": "アメリカ",
+     "en": [
+      "America",
+      "the USA",
+      "the US",
+      "American"
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "jp": "アメリカはおおきいですか。",
+     "en": "Is America big?",
+     "source": "phrase"
+    },
+    {
+     "jp": "はい、アメリカはおおきいです。",
+     "en": "Yes, America is big.",
+     "source": "phrase"
+    },
+    {
+     "jp": "ベトナムはちいさいですか。",
+     "en": "Is Vietnam small?",
+     "source": "phrase"
+    },
+    {
+     "jp": "ブラジルはおおきいです。",
+     "en": "Brazil is big.",
+     "source": "phrase"
+    },
+    {
+     "jp": "にほんじんです。",
+     "en": "I'm Japanese.",
+     "source": "phrase"
+    },
+    {
+     "jp": "アメリカはおおきいです。",
+     "en": "America is big.",
+     "source": "tip"
+    },
+    {
+     "jp": "にほんはおおきいですか。",
+     "en": "Is Japan big?",
+     "source": "tip"
+    }
+   ],
+   "tips": [
+    {
+     "title": "Describing things with です",
+     "body": [
+      {
+       "kind": "text",
+       "text": "To describe something in Japanese, place an adjective before です (desu). This is the polite way to make a statement.",
+       "highlight": [
+        "です"
+       ]
+      },
+      {
+       "kind": "table",
+       "rows": [
+        [
+         "Structure",
+         "Meaning"
+        ],
+        [
+         "[Topic] は [adjective] です",
+         "[Topic] is [adjective]."
+        ]
+       ]
+      },
+      {
+       "kind": "example",
+       "jp": "アメリカはおおきいです。",
+       "en": "America is big.",
+       "highlight": [
+        "です"
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "To ask a question, simply add か at the end. No change in word order is needed!",
+       "highlight": [
+        "か"
+       ]
+      },
+      {
+       "kind": "example",
+       "jp": "にほんはおおきいですか。",
+       "en": "Is Japan big?",
+       "highlight": [
+        "か"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
