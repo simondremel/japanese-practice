@@ -1,7 +1,8 @@
 // Per-device progress, kept in localStorage. Everything degrades to defaults if storage is unavailable.
 
 export type ItemStat = { seen: number; right: number; last: number };
-export type Settings = { units: number[]; length: number };
+export type Mode = "translate" | "kana";
+export type Settings = { mode: Mode; units: number[]; length: number; kanaRows: string[]; kanaLength: number };
 
 const STATS_KEY = "jp-practice:stats:v1";
 const SETTINGS_KEY = "jp-practice:settings:v1";

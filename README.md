@@ -8,7 +8,9 @@ A small web app for practicing the Japanese words and sentences from the Duoling
 
 - **English → Japanese.** You see an English sentence and type it in Japanese with your phone's hiragana keyboard. Punctuation and spacing are ignored. Katakana words typed in hiragana count as correct, with a reminder. The app explains two common slips: writing わ for the particle は, and letting the keyboard convert to kanji. Hints show the words in the sentence, then the romaji. Missed sentences come back once at the end of the session, and sentences you often miss show up more often.
 
-More modes will be added in `src/modes/`.
+- **Hiragana.** You see a romanized syllable (ka, shi, kya…) and type the hiragana. Pick which rows of the chart to drill: basic, dakuten (が, ぱ…) and combinations (きゃ…). A right answer moves on by itself. Typing katakana or romaji is pointed out, and same-sound spellings (じ/ぢ, ず/づ, お/を) are accepted with a note.
+
+Modes live in `src/modes/`.
 
 ## Updating the course data
 
