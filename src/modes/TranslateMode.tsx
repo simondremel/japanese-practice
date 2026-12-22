@@ -29,6 +29,9 @@ export default function TranslateMode({ items, onDone, onQuit }: Props) {
   const [results, setResults] = useState<Result[]>([]);
   const [requeued, setRequeued] = useState<Set<string>>(new Set());
   const inputRef = useRef<HTMLTextAreaElement>(null);
+  // Where tapped hint words go. Tracked separately so tapping doesn't need to refocus
+  // the field (which would pop the keyboard up over the word list on phones).
+  const caret = useRef(0);
 
   const item = queue[index];
   const total = queue.length;
@@ -82,6 +85,13 @@ export default function TranslateMode({ items, onDone, onQuit }: Props) {
     setVerdict({ ok: true, note: "Marked as correct." });
   }
 
+  function insertWord(w: string) {
+    if (answered) return;
+    const at = Math.min(caret.current, answer.length);
+    setAnswer(answer.slice(0, at) + w + answer.slice(at));
+    caret.current = at + w.length;
+  }
+
   function next() {
     if (index + 1 >= queue.length) {
       onDone(results);
@@ -89,6 +99,7 @@ export default function TranslateMode({ items, onDone, onQuit }: Props) {
     }
     setIndex(index + 1);
     setAnswer("");
+    caret.current = 0;
     setVerdict(null);
     setHint(0);
   }
@@ -137,7 +148,12 @@ export default function TranslateMode({ items, onDone, onQuit }: Props) {
         spellCheck={false}
         enterKeyHint={answered ? "next" : "done"}
         onChange={(e) => {
-          if (!answered) setAnswer(e.target.value);
+          if (answered) return;
+          setAnswer(e.target.value);
+          caret.current = e.target.selectionEnd ?? e.target.value.length;
+        }}
+        onSelect={(e) => {
+          caret.current = e.currentTarget.selectionEnd ?? answer.length;
         }}
         onKeyDown={onKeyDown}
       />
@@ -145,9 +161,14 @@ export default function TranslateMode({ items, onDone, onQuit }: Props) {
       {!answered && hint > 0 && (
         <div className="hints">
           {bank.length > 0 && (
-            <ul className="bank" aria-label="Words in this sentence">
+            <ul className="bank" aria-label="Words in this sentence. Tap one to add it to your answer.">
               {bank.map((w) => (
-                <li key={w}><b lang="ja">{w}</b><span>{wordMeaning(w)}</span></li>
+                <li key={w}>
+                  <button type="button" onClick={() => insertWord(w)} aria-label={`Add ${w} (${wordMeaning(w)})`}>
+                    <b lang="ja">{w}</b>
+                    <span>{wordMeaning(w)}</span>
+                  </button>
+                </li>
               ))}
             </ul>
           )}

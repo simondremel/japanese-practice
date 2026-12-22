@@ -136,7 +136,13 @@ h2 { font: 600 18px/1.3 var(--f-body); margin: 2px 0 4px; }
 .answer.is-wrong { border-color: var(--wrong); }
 .hints { display: grid; gap: 8px; }
 .bank { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
-.bank li { background: var(--ai-soft); border-radius: 10px; padding: 6px 10px; display: grid; }
+.bank button {
+  display: grid; justify-items: start; text-align: left;
+  background: var(--ai-soft); color: var(--ink);
+  border: 1px solid transparent; border-radius: 10px; padding: 6px 10px; min-height: 44px;
+  -webkit-tap-highlight-color: transparent;
+}
+.bank button:active { border-color: var(--ai); transform: translateY(1px); }
 .bank b { font: 500 18px/1.3 var(--f-jp); }
 .bank span { font-size: 12px; color: var(--muted); }
 .romaji { font-size: 15px; color: var(--muted); margin: 0; font-style: italic; }

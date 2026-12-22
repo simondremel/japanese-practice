@@ -57,6 +57,20 @@ describe("TranslateMode", () => {
     expect(screen.getByText("ocha desu.")).toBeTruthy();
   });
 
+  it("tapping a hint word inserts it at the cursor", () => {
+    render(<TranslateMode items={[items[0]]} onDone={() => {}} onQuit={() => {}} />);
+    fireEvent.click(screen.getByText("Hint: words"));
+    fireEvent.click(screen.getByText("おちゃ"));
+    expect(input().value).toBe("おちゃ");
+    type("おちゃです");
+    input().setSelectionRange(0, 0);
+    fireEvent.select(input());
+    fireEvent.click(screen.getByText("おちゃ"));
+    expect(input().value).toBe("おちゃおちゃです");
+    fireEvent.click(screen.getByText("おちゃ"));
+    expect(input().value).toBe("おちゃおちゃおちゃです");
+  });
+
   it("'I was right' removes the requeued copy", () => {
     const onDone = vi.fn();
     render(<TranslateMode items={[items[0]]} onDone={onDone} onQuit={() => {}} />);
